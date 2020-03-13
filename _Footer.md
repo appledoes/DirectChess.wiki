@@ -1,0 +1,1 @@
+**This is the wiki of DirectChess, and has been put on Github. Copyright Info can be found in the project in _LICENSE.md_**
